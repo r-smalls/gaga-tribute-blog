@@ -1,0 +1,136 @@
+/*
+    font-family: "Shrikhand", serif;
+    font-family: "Sansita", sans-serif;
+    font-family: "Scope One", serif;
+-------------------------------------------
+    COLOR SCHEME:
+    #28262C, #693838, #223032, #516571, #4b5e69, #a1adb4, #B8B0C1, #A1B4B4, #e4dbee
+
+*/
+
+
+body {
+    margin: 0;
+    background-color: #516571;
+    color: whitesmoke;
+}
+
+header {
+    background: #6F859A;
+    background-image: url(pics/light-refract-hero.jpg);
+    height: 300px;
+    background-size: cover;
+    background-position: 0%;
+    align-content: center;
+    position: relative;
+    border-bottom: solid #223032 35px;
+}
+
+header img {
+    float: left;
+    height: 260px;
+    position: absolute;
+    bottom: 12px;
+    left: 200px;
+    border: solid #28262C 6px;
+    border-radius: 50px;
+}
+
+h1 {
+    text-align: center;
+    padding: 1px 0px 1px 500px;
+    background-color: rgba(184, 176, 193, 0.9);
+    font-family: "Shrikhand", serif;
+    color: #28262C;
+    font-size: 75px;
+}
+
+h1 span {
+    font-family: "Sansita", sans-serif;
+    font-style: italic;
+    font-size: 50px;
+    color: #693838;
+}
+
+.intro {
+    margin: 10px 50px 10px 50px;
+    line-height: 1.5;
+    font-family: "Scope One", sans-serif;
+    font-weight: 600;
+    border-bottom: dotted #223032 25px;
+}
+
+.intro p {
+    font-size: 32px;
+    color: #a1adb4;
+    padding: 30px 80px 35px 80px;
+    background-color: #4b5e69;
+    border-radius: 50px;
+    border: solid rgba(34, 48, 50, 0.06) 4px;
+}
+
+.about, .fashion {
+    margin: 75px;
+    background-color: #a1adb4;
+    font-family: "Scope One", serif;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px #3D4041;
+}
+
+h2 {
+    font-family: "Sansita", sans-serif;
+    font-size: 38px;
+    padding: 65px 65px 10px 65px;
+    color: #223032;
+}
+
+h3 {
+    font-family: "Sansita", sans-serif;
+    font-size: 30px;
+    padding: 25px 65px 8px 65px;
+    color: #223032;    
+}
+
+ul {
+    list-style-type: none;
+}
+
+p {
+    font-family: "Scope One", serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #516571;
+    padding: 0px 65px 0px 80px;
+}
+
+li {
+    font-family: "Sansita", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #4b5e69;
+    padding: 0px 65px 0px 65px;
+}
+
+blockquote {
+    font-family: "Scope One", serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #516571;
+    padding: 0px 65px 5px 20px;
+}
+
+a:link {
+    color: #A1B4B4;
+}
+
+a:visited {
+    color: #9d97a3;
+}
+
+footer {
+    background: #223032;
+    color: #A1B4B4;
+    padding: 10px;
+    font-family: "Scope One", serif;
+}
+
